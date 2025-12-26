@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | Bayu Bachtiar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a2e0e6b6f0.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <!-- BACKGROUND CANVAS -->
+  <canvas id="stars"></canvas>
+
+  <!-- MODAL DETAIL SKILL -->
+  <div id="skillModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+      <div class="modal-gallery" id="modalGallery"></div>
+    </div>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div class="dashboard active" id="dashboard">
+
+    <!-- NAVBAR -->
+    <nav>
+      <div class="logo">MyPortofolio</div>
+      <ul>
+        <li><a href="#home" onclick="showSection('home')">Home</a></li>
+        <li><a href="#skills" onclick="showSection('skills')">Keahlian</a></li>
+        <li><a href="#contact" onclick="showSection('contact')">Kontak</a></li>
+        <li><a href="#message" onclick="showSection('message')">Pesan</a></li>
+      </ul>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="content-section active fade-item">
+      <img src="bayu-profil1.jpeg" alt="Foto Diri" class="profile-pic">
+
+      <h1>Halo, Saya <span class="highlight">Bayu Bachtiar</span></h1>
+
+      <h2 class="typing-text">
+        <span id="typed"></span><span class="cursor">|</span>
+      </h2>
+
+      <p>
+        Saya seorang <b>Web Developer</b> dan <b>Desainer Kreatif</b> yang percaya bahwa teknologi dan seni dapat berjalan beriringan
+        untuk menciptakan pengalaman digital yang bermakna, fungsional, dan berorientasi pada pengguna.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="content-section fade-item">
+      <h2>Keahlian</h2>
+
+      <div class="skills">
+        <div class="skill" data-speed="2">
+          <img src="web development.jpg" alt="Web Development">
+          <h3>Web Development</h3>
+          <p>Membangun website modern dan responsif dengan HTML, CSS, dan JavaScript.</p>
+        </div>
+
+        <div class="skill" data-speed="3">
+          <img src="desain.webp" alt="Creative Design">
+          <h3>Creative Design</h3>
+          <p>Desain UI/UX dan visual branding menggunakan Figma, Canva, dan Photoshop.</p>
+        </div>
+
+        <div class="skill" data-speed="2.5">
+          <img src="technical support.webp" alt="Technical Support">
+          <h3>Technical Support</h3>
+          <p>Pemecahan masalah hardware dan software secara efisien.</p>
+        </div>
+
+        <div class="skill" data-speed="4">
+          <img src="digital marketing.webp" alt="Digital Marketing">
+          <h3>Digital Marketing</h3>
+          <p>Strategi pemasaran digital dan analisis performa kampanye.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="content-section fade-item">
+      <h2 class="contact-title">Hubungi Saya</h2>
+
+      <div class="contact-container">
+        <div class="contact-card">
+          <i class="fas fa-envelope contact-icon"></i>
+          <h3>Email</h3>
+          <p><a href="mailto:bayubachtiar@gmail.com">bayubachtiar@gmail.com</a></p>
+        </div>
+
+        <div class="contact-card">
+          <i class="fas fa-phone contact-icon"></i>
+          <h3>Telepon</h3>
+          <p><a href="tel:+6281234567890">+62 812-3456-7890</a></p>
+        </div>
+
+        <div class="contact-card">
+          <i class="fas fa-map-marker-alt contact-icon"></i>
+          <h3>Lokasi</h3>
+          <p>Serang, Indonesia</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MESSAGE -->
+    <section id="message" class="content-section fade-item">
+      <h2 class="message-title">Kirim Pesan</h2>
+
+      <form onsubmit="sendMessage(event)" class="message-form">
+        <input type="text" id="name" placeholder="Nama Anda" required>
+        <input type="email" id="email" placeholder="Email Anda" required>
+        <textarea id="msg" placeholder="Tulis pesan Anda..." required></textarea>
+        <button type="submit" class="btn-send">Kirim Sekarang</button>
+      </form>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
